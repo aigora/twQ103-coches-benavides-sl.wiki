@@ -22,3 +22,4 @@ Para recoger los datos del vehículo hemos creado una estructura donde guardarlo
 En el caso del usuario hemos repetido la misma acción creando una estructura donde guardar el nombre y la contraseña.
 
 En ambos ficheros hemos contado con que cada una de las lineas del fichero correspondía con un vehículo y sus características o con una persona y sus datos. Para ello hemos separado cada unos de los componentes por un punto y coma lo cual nos facilita la lectura del fichero.
+![](https://github.com/aigora/twQ103-coches-benavides-sl/blob/master/Captura_Fichero.PNG)
