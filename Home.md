@@ -9,12 +9,26 @@ La principal función del trabajo seria la asistencia a un empleado del concesio
 Para ello queríamos integrar funciones las cuales nos permitiesen registrar coches, otras que nos permitiesen llevar un orden del inventario el cual pudiésemos clasificar por precios o por kilómetros recorridos.
 Finalmente hemos conseguido implementar al trabajo nuestros objetivos iniciales y hemos logrado mejorarlos incluyendo por ejemplo una función la cual nos permite registrar una compra directamente desde el programa.
 
+![](https://github.com/aigora/twQ103-coches-benavides-sl/blob/master/Captura_Registra.PNG)
+
+Acción de registrar coche.
+
+![](https://github.com/aigora/twQ103-coches-benavides-sl/blob/master/Captura_Muestra.PNG)
+
+Acción de mostrar el inventario.
+
 # -USO DEL PROGRAMA- 
 Nada mas comenzar el programa nos pedirá que introduzcamos nuestro nombre de usuario y contraseña, de esta manera solo podrán tener acceso los trabajadores del concesionario. Al acceder se nos desplegara un menú por pantalla el cual nos mostrara las aplicaciones del programa las cuales nos mostraran diferente tipos de búsquedas,un listado de los vehículos disponibles en el concesionario, la opción de registrar nuevos vehículos y por ultimo la realización de una compra.
+
+![](https://github.com/aigora/twQ103-coches-benavides-sl/blob/master/Captura_Compra.PNG)
+Acción de comprar un coche, después se cerraría la aplicación.
 
 # -ELABORACIÓN-
 A la hora de crear el programa lo primero que decidimos fue construir un menú principal con un switch-case en el cual nos apareciesen las aplicaciones principales del programa y crear un fichero donde guardaríamos los vehículos, a partir de este fichero fuimos implementando funciones las cuales nos permitiesen interactuar de diferentes maneras con los elementos del fichero.
 Después decidimos introducir como complemento un registro en el cual te pidiesen tus datos para poder acceder al resto del programa.
+
+![](https://github.com/aigora/twQ103-coches-benavides-sl/blob/master/Captura_Buscar.PNG)
+Ejemplo de una función para buscar.
 
 # -FICHEROS-
 Para realizar el programa hemos necesitado crear dos ficheros. Uno de ellos contiene los nombres de usuario y las contraseñas que te permiten acceder al programa, y en el otro se encuentran todos los vehículos que tiene el concesionario.
